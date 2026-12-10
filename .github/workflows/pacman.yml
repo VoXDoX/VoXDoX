@@ -2,13 +2,13 @@ name: Generate pacman animation
 
 on:
   schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+    - cron: "17 0,12 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
-    - main
+      - main
 
 jobs:
   generate:
@@ -23,11 +23,15 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
 
+      - name: Verify both themes were generated
+        run: |
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
 
-      - name: push pacman-contribution-graph.svg to the output branch
+      - name: Publish Pac-Man SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
-          target_branch: output
+          target_branch: pacman-output
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
