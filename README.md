@@ -7,8 +7,8 @@
   </picture></p>
 
   <p><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VoXDoX/VoXDoX/output/pacman-contribution-graph-dark.svg">
-    <img src="https://raw.githubusercontent.com/VoXDoX/VoXDoX/output/pacman-contribution-graph.svg" width="840" alt="Pac-Man на графике вкладов VoXDoX" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VoXDoX/VoXDoX/pacman-output/pacman-contribution-graph-dark.svg">
+    <img src="https://raw.githubusercontent.com/VoXDoX/VoXDoX/pacman-output/pacman-contribution-graph.svg" width="840" alt="Pac-Man на графике вкладов VoXDoX" />
   </picture></p>
 
   <p><picture>
